@@ -1,1 +1,26 @@
-export const portfolioData = [{id: '1',title: 'Patrones Botánicos para Textil',description: 'Una colección de patrones inspirados en la flora tropical, creados para una marca de moda sostenible. El proyecto incluyó el diseño de estampados exclusivos para vestidos y accesorios.',imageUrl: '/images/portfolio-textile.jpg',category: 'Textil y Moda',client: 'EcoChic Apparel',},{id: '2',title: 'Mural "Sabor Local"',description: 'Un mural vibrante que adorna la pared principal de un restaurante boutique, capturando la esencia de la gastronomía local y los ingredientes frescos. Diseñado para crear una experiencia inmersiva para los comensales.',imageUrl: '/images/portfolio-restaurant.jpg',category: 'Hospitalidad (Restaurantes)',client: 'El Fogón Artesanal',},{id: '3',title: 'Ilustraciones para Branding Hotelero',description: 'Serie de ilustraciones utilizadas en la identidad de marca de un hotel boutique, desde papelería hasta amenidades. El objetivo fue reflejar la elegancia y la tranquilidad del establecimiento.',imageUrl: '/images/portfolio-hotel.jpg',category: 'Hospitalidad (Hoteles)',client: 'Serenity Suites',},{id: '4',title: 'Diseño de Empaques para Indumentaria',description: 'Ilustraciones personalizadas para la línea de empaques de una marca de ropa infantil. Los diseños lúdicos y coloridos buscan captar la atención de los niños y sus padres, mejorando la experiencia de unboxing.',imageUrl: '/images/portfolio-apparel-packaging.jpg',category: 'Indumentaria (Packaging)',client: 'Little Explorers Co.',},{id: '5',title: 'Colección de Papelería Temática',description: 'Desarrollo de ilustraciones para una línea de cuadernos, agendas y tarjetas con temática de viaje. Los diseños evocan aventura y descubrimiento, dirigidos a un público joven y creativo.',imageUrl: '/images/portfolio-stationery.jpg',category: 'Bienes de Consumo (Papelería)',client: 'Wanderlust Prints',},{id: '6',title: 'Texturas Abstractas para Interiorismo',description: 'Creación de texturas y patrones abstractos para la decoración de interiores de una cafetería moderna. Las ilustraciones se aplicaron en elementos como paneles decorativos y vajilla, aportando cohesión estética.',imageUrl: '/images/portfolio-interiors.jpg',category: 'Hospitalidad (Interiores)',client: 'Café Nomad',},];
+export const portfolioData = [
+    {
+        id: '1',
+        title: 'Textil & Patrones Botánicos',
+        description: 'Una colección de patrones inspirados en la flora tropical, creados para una marca de moda de alta costura. Diseños exclusivos impresos sobre seda pura.',
+        imageUrl: '/images/textile.png',
+        category: 'Textil y Moda',
+        client: 'Maison Écologique',
+    },
+    {
+        id: '2',
+        title: 'Campaña Editorial "Viento y Seda"',
+        description: 'Ilustraciones para la editorial de primavera de una reconocida casa de alta moda. Uso de acuarela y tinta fina para capturar la esencia del movimiento.',
+        imageUrl: '/images/editorial.png',
+        category: 'Indumentaria & Editorial',
+        client: 'Vogue Independiente',
+    },
+    {
+        id: '3',
+        title: 'Arte Inmersivo: The Grand Lobby',
+        description: 'Imponente pieza abstracta comisionada para el recibidor de un hotel boutique 5 estrellas. Formas fluidas con texturas de pan de oro para evocar lujo y calidez.',
+        imageUrl: '/images/hospitality.png',
+        category: 'Hospitalidad (Interiores)',
+        client: 'The Aureus Hotel',
+    },
+];

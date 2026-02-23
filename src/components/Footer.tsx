@@ -1,1 +1,50 @@
-import React from 'react';import Link from 'next/link';export default function Footer() {return (<footer className="bg-neutral text-white py-8 mt-12"><div className="container mx-auto px-4 text-center"><div className="flex flex-col md:flex-row justify-between items-center mb-6"><div className="mb-4 md:mb-0"><Link href="/" className="text-2xl font-serif font-bold text-primary hover:text-white transition duration-300">Sara Toro Studio</Link><p className="text-sm mt-2">Arte visual estratégico para marcas que inspiran.</p></div><div className="flex space-x-6 mb-4 md:mb-0"><Link href="/about" className="text-white hover:text-primary transition duration-300">Quiénes Somos</Link><Link href="/portfolio" className="text-white hover:text-primary transition duration-300">Portfolio</Link><Link href="/licensing" className="text-white hover:text-primary transition duration-300">Licencias</Link><Link href="/contact" className="text-white hover:text-primary transition duration-300">Contacto</Link></div><div className="flex space-x-4"><a href="#" target="_blank" rel="noopener noreferrer" className="text-white hover:text-primary transition duration-300" aria-label="LinkedIn"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg></a><a href="#" target="_blank" rel="noopener noreferrer" className="text-white hover:text-primary transition duration-300" aria-label="Instagram"><svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C8.74 0 8.334.01 7.006.07c-1.285.06-2.072.24-2.738.508-.667.27-1.294.66-1.854 1.22-.56.56-1.049 1.187-1.319 1.854-.268.666-.448 1.453-.508 2.738C.01 8.334 0 8.74 0 12s.01 3.666.07 4.994c.06 1.285.24 2.072.508 2.738.27.667.66 1.294 1.22 1.854.56.56 1.187 1.049 1.854 1.319.666.268 1.453.448 2.738.508 1.334.06 1.74.07 4.994.07s3.666-.01 4.994-.07c1.285-.06 2.072-.24 2.738-.508.667-.27 1.294-.66 1.854-1.22.56-.56 1.049-1.187 1.319-1.854.268-.666.448-1.453.508-2.738.06-1.334.07-1.74.07-4.994s-.01-3.666-.07-4.994c-.06-1.285-.24-2.072-.508-2.738-.27-.667-.66-1.294-1.22-1.854-.56-.56-1.187-1.049-1.854-1.319-.666-.268-1.453-.448-2.738-.508C15.666.01 15.26 0 12 0zm0 2.16c3.2 0 3.585.016 4.85.07c1.17.055 1.805.249 2.227.423.42.176.76.419 1.05.708.29.29.533.63.707 1.05.174.422.368 1.057.423 2.227.054 1.265.07 1.65.07 4.85s-.016 3.585-.07 4.85c-.055 1.17-.249 1.805-.423 2.227-.176.42-.419.76-.708 1.05-.29.29-.63.533-1.05.707-.422.174-1.057.368-2.227.423-1.265.054-1.65.07-4.85.07s-3.585-.016-4.85-.07c-1.17-.055-1.805-.249-2.227-.423-.42-.176-.76-.419-1.05-.708-.29-.29-.533-.63-.707-1.05-.174-.422-.368-1.057-.423-2.227-.054-1.265-.07-1.65-.07-4.85s.016-3.585.07-4.85c.055-1.17.249-1.805.423-2.227.176-.42.419-.76.708-1.05.29-.29.63-.533 1.05-.707.422-.174 1.057-.368 2.227-.423C8.415 2.176 8.74 2.16 12 2.16zm0 3.635c-3.415 0-6.19 2.776-6.19 6.19s2.775 6.19 6.19 6.19 6.19-2.776 6.19-6.19-2.775-6.19-6.19-6.19zm0 10.16c-2.187 0-3.97-1.783-3.97-3.97s1.783-3.97 3.97-3.97 3.97 1.783 3.97 3.97-1.783 3.97-3.97 3.97zm6.406-11.845c-.607 0-1.1.493-1.1 1.1s.493 1.1 1.1 1.1 1.1-.493 1.1-1.1-.493-1.1-1.1-1.1z"></path></svg></a></div></div><div className="border-t border-gray-700 pt-6 mt-6"><p className="text-sm text-gray-400">&copy; {new Date().getFullYear()} Sara Toro Studio. Todos los derechos reservados.</p></div></div></footer>);}
+import React from 'react';
+import Link from 'next/link';
+
+export default function Footer() {
+    return (
+        <footer className="bg-[#111111] text-gray-400 py-16 border-t border-gray-800">
+            <div className="container mx-auto px-6">
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+
+                    <div className="col-span-1 md:col-span-2">
+                        <Link href="/" className="text-2xl font-serif font-light text-secondary uppercase tracking-widest hover:text-white transition duration-300">
+                            Sara Toro
+                        </Link>
+                        <p className="text-sm mt-4 max-w-sm tracking-wide leading-relaxed">
+                            Fine Art & Strategic Design. Translating brand essence into bespoke visual art and licensing solutions for high-end fashion, textiles, and hospitality.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 className="text-secondary font-sans text-xs tracking-widest uppercase mb-4">Studio</h4>
+                        <ul className="space-y-3">
+                            <li><Link href="/about" className="hover:text-accent transition duration-300">About</Link></li>
+                            <li><Link href="/portfolio" className="hover:text-accent transition duration-300">Selected Works</Link></li>
+                            <li><Link href="/licensing" className="hover:text-accent transition duration-300">Art Licensing</Link></li>
+                            <li><Link href="/contact" className="hover:text-accent transition duration-300">Inquire</Link></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 className="text-secondary font-sans text-xs tracking-widest uppercase mb-4">Social</h4>
+                        <ul className="space-y-3">
+                            <li><a href="#" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition duration-300">Instagram</a></li>
+                            <li><a href="#" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition duration-300">LinkedIn</a></li>
+                            <li><a href="#" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition duration-300">Pinterest</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs tracking-widest uppercase">
+                    <p>&copy; {new Date().getFullYear()} Sara Toro Studio. All Rights Reserved.</p>
+                    <div className="flex space-x-6 mt-4 md:mt-0">
+                        <Link href="/privacy" className="hover:text-accent transition duration-300">Privacy Policy</Link>
+                        <Link href="/terms" className="hover:text-accent transition duration-300">Terms of Service</Link>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    );
+}
