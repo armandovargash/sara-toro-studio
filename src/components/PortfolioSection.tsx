@@ -9,38 +9,55 @@ interface PortfolioSectionProps {
     showAll?: boolean;
 }
 
-export default function PortfolioSection({ title = 'Nuestro Portfolio', description = 'Una muestra de nuestro trabajo creativo que transforma marcas y espacios.', showAll = false }: PortfolioSectionProps) {
-    const itemsToShow = showAll ? portfolioData : portfolioData.slice(0, 3); // Show top 3 on homepage, all on portfolio page.
+export default function PortfolioSection({
+    title = 'Selected Works',
+    description = 'A curated selection of bespoke illustrations created for leading brands.',
+    showAll = false,
+}: PortfolioSectionProps) {
+    const itemsToShow = showAll ? portfolioData : portfolioData.slice(0, 3);
 
     return (
-        <section className="py-16 bg-white text-neutral">
-            <div className="container mx-auto px-4">
-                <h2 className="text-4xl font-serif text-center mb-8 text-primary">{title}</h2>
-                {description && (
-                    <p className="text-lg text-center max-w-3xl mx-auto mb-12 leading-relaxed">{description}</p>
-                )}
+        <section className="py-24 bg-[#1A1A1A] text-secondary">
+            <div className="container mx-auto px-6">
+                <div className="text-center mb-16">
+                    <h2 className="text-4xl md:text-5xl font-serif font-light tracking-wide mb-4">{title}</h2>
+                    <div className="w-16 h-px bg-accent mx-auto mb-6" />
+                    {description && (
+                        <p className="text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">{description}</p>
+                    )}
+                </div>
+
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {itemsToShow.map(item => (
-                        <div key={item.id} className="bg-secondary rounded-lg shadow-lg overflow-hidden group">
-                            <div className="relative w-full h-64">
-                                <Image src={item.imageUrl} alt={item.title} layout="fill" objectFit="cover" className="transition-transform duration-300 group-hover:scale-105" />
+                    {itemsToShow.map((item) => (
+                        <div key={item.id} className="group overflow-hidden bg-[#111111]">
+                            <div className="relative w-full h-72 overflow-hidden">
+                                <Image
+                                    src={item.imageUrl}
+                                    alt={item.title}
+                                    fill
+                                    sizes="(max-width: 768px) 100vw, 33vw"
+                                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                />
                             </div>
-                            <div className="p-6">
-                                <h3 className="text-2xl font-serif mb-2 text-primary group-hover:text-accent transition duration-300">{item.title}</h3>
-                                <p className="text-md mb-2 text-neutral-700"><strong>Cliente:</strong> {item.client}</p>
-                                <p className="text-md text-neutral-600"><strong>Categoría:</strong> {item.category}</p>
-                                <p className="text-sm text-gray-500 mt-4">{item.description}</p>
+                            <div className="p-6 border-t border-gray-800">
+                                <p className="text-xs tracking-widest uppercase text-accent mb-2">{item.category}</p>
+                                <h3 className="text-xl font-serif font-light text-secondary mb-1">{item.title}</h3>
+                                <p className="text-sm text-gray-500">{item.client}</p>
                             </div>
                         </div>
                     ))}
                 </div>
-                <div className="text-center mt-12">
-                    {!showAll && (
-                        <Link href="/portfolio" className="bg-primary text-white py-3 px-8 rounded-lg text-lg hover:bg-accent transition duration-300 transform hover:scale-105 shadow-lg">
-                            Ver Portfolio Completo
+
+                {!showAll && (
+                    <div className="text-center mt-16">
+                        <Link
+                            href="/portfolio"
+                            className="inline-block border border-accent text-accent text-sm tracking-widest uppercase px-10 py-4 hover:bg-accent hover:text-primary transition duration-300"
+                        >
+                            View All Works
                         </Link>
-                    )}
-                </div>
+                    </div>
+                )}
             </div>
         </section>
     );

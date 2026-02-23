@@ -7,7 +7,10 @@ interface CallToActionProps {
 
 export default function CallToAction({ text, link }: CallToActionProps) {
     return (
-        <Link href={link} className="inline-block bg-primary text-white py-3 px-8 rounded-lg text-lg font-semibold hover:bg-accent transition duration-300 transform hover:-translate-y-1 shadow-md">
+        <Link
+            href={link}
+            className="inline-block border border-accent text-accent text-sm tracking-widest uppercase px-10 py-4 hover:bg-accent hover:text-primary transition duration-300"
+        >
             {text}
         </Link>
     );
